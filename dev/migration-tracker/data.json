@@ -110,7 +110,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "",
+    "notes": "External Work: #8948, External Work: #7285, External Work: #9601",
     "sortOrder": 46,
     "downstreamCount": 2,
     "trackingIssue": "N/A",
@@ -139,7 +139,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #7285, External Work: #8948, External Work: #9601",
+    "notes": "Missing _reference.go or _identity.go, External Work: #8948, External Work: #7285, External Work: #9601",
     "sortOrder": 136,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -166,7 +166,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #4820, External Work: #4821, External Work: #12332",
+    "notes": "External Work: #12332",
     "sortOrder": 37,
     "downstreamCount": 3,
     "trackingIssue": "N/A",
@@ -225,7 +225,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #4754, External Work: #8951, External Work: #14847, External Work: #14848",
+    "notes": "External Work: #14848, External Work: #14847, External Work: #8952, External Work: #8951, External Work: #6992",
     "sortOrder": 138,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -252,7 +252,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #6992, External Work: #8952",
+    "notes": "Missing _reference.go or _identity.go, External Work: #8952, External Work: #6992",
     "sortOrder": 139,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -509,12 +509,12 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go",
+    "notes": "Missing _reference.go or _identity.go, External Work: #14331",
     "sortOrder": 154,
     "downstreamCount": 0,
     "trackingIssue": "[#14331](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/14331)",
     "assignee": "anhdle-sso, daedalus-agent-bot",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "appengine",
@@ -536,7 +536,7 @@
       "tests": false
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #14099 is closed but direct controller is not registered in code, External Work: #5706, External Work: #15593, External Work: #15594",
+    "notes": "Tracking issue #14099 is closed but direct controller is not registered in code, External Work: #15593, External Work: #15594, External Work: #5706",
     "sortOrder": 155,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -592,7 +592,7 @@
       "tests": false
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #14333 is closed but direct controller is not registered in code, External Work: #15300, External Work: #15301, External Work: #15434, External Work: #15435, External Work: #15445",
+    "notes": "Tracking issue #14333 is closed but direct controller is not registered in code, External Work: #15434, External Work: #15300, External Work: #15445, External Work: #15435, External Work: #15301",
     "sortOrder": 157,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -887,7 +887,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #10100 is closed but direct controller is not registered in code, External Work: #11197",
+    "notes": "Tracking issue #10100 is closed but direct controller is not registered in code, Missing _reference.go or _identity.go, External Work: #11197",
     "sortOrder": 189,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -1038,7 +1038,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #774, External Work: #786, External Work: #12946",
+    "notes": "External Work: #12946",
     "sortOrder": 17,
     "downstreamCount": 8,
     "trackingIssue": "N/A",
@@ -1096,7 +1096,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #723, External Work: #4994, External Work: #5011, External Work: #5944, External Work: #11596",
+    "notes": "External Work: #11596, External Work: #5944, External Work: #4994",
     "sortOrder": 197,
     "downstreamCount": 0,
     "trackingIssue": "[#10101](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10101)",
@@ -1360,7 +1360,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #370, External Work: #796",
+    "notes": "Missing _reference.go or _identity.go, External Work: #370, External Work: #796",
     "sortOrder": 216,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -1419,7 +1419,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #886, External Work: #12312",
+    "notes": "Missing _reference.go or _identity.go, External Work: #12312",
     "sortOrder": 224,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -1508,7 +1508,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "cloudscheduler",
@@ -1622,7 +1622,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go",
+    "notes": "Missing _reference.go or _identity.go, External Work: #9958, External Work: #7578, External Work: #7330",
     "sortOrder": 21,
     "downstreamCount": 7,
     "trackingIssue": "N/A",
@@ -1652,11 +1652,11 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #7330, External Work: #7578, External Work: #9958",
+    "notes": "Missing _reference.go or _identity.go, External Work: #9958, External Work: #7578, External Work: #7330",
     "sortOrder": 234,
     "downstreamCount": 0,
-    "trackingIssue": "[#10103](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10103)",
-    "assignee": "factorybot-robot, daedalus-agent-bot",
+    "trackingIssue": "N/A",
+    "assignee": "",
     "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
@@ -1686,7 +1686,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #450, External Work: #6975, External Work: #7736, External Work: #8857, External Work: #11605",
+    "notes": "Missing _reference.go or _identity.go, External Work: #11605, External Work: #8857, External Work: #6975, External Work: #7736",
     "sortOrder": 16,
     "downstreamCount": 9,
     "trackingIssue": "N/A",
@@ -1837,7 +1837,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #570",
+    "notes": "External Work: #16332, External Work: #5440",
     "sortOrder": 237,
     "downstreamCount": 0,
     "trackingIssue": "[#10108](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10108)",
@@ -1866,11 +1866,11 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #16332",
+    "notes": "External Work: #16332, External Work: #5440",
     "sortOrder": 31,
     "downstreamCount": 4,
-    "trackingIssue": "[#10109](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10109)",
-    "assignee": "factorybot-robot, walle-agent-bot, daedalus-agent-bot",
+    "trackingIssue": "N/A",
+    "assignee": "",
     "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
@@ -1964,7 +1964,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #4541, External Work: #7316, External Work: #9978",
+    "notes": "Missing _reference.go or _identity.go, External Work: #9980, External Work: #9978, External Work: #7316",
     "sortOrder": 241,
     "downstreamCount": 0,
     "trackingIssue": "[#10111](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10111)",
@@ -1996,8 +1996,8 @@
     "notes": "Missing _reference.go or _identity.go, External Work: #9980",
     "sortOrder": 242,
     "downstreamCount": 0,
-    "trackingIssue": "[#10112](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10112)",
-    "assignee": "factorybot-robot, feynman-agent-bot",
+    "trackingIssue": "N/A",
+    "assignee": "",
     "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
@@ -2075,7 +2075,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go",
+    "notes": "Missing _reference.go or _identity.go, External Work: #15317",
     "sortOrder": 12,
     "downstreamCount": 12,
     "trackingIssue": "N/A",
@@ -2205,8 +2205,8 @@
     "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 89,
     "downstreamCount": 1,
-    "trackingIssue": "[#10115](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10115)",
-    "assignee": "factorybot-robot, feynman-agent-bot",
+    "trackingIssue": "N/A",
+    "assignee": "",
     "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
@@ -2263,7 +2263,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #5958, External Work: #6168, External Work: #9989",
+    "notes": "Missing _reference.go or _identity.go, External Work: #9989, External Work: #6168, External Work: #5958",
     "sortOrder": 22,
     "downstreamCount": 7,
     "trackingIssue": "N/A",
@@ -2409,11 +2409,11 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go",
+    "notes": "Missing _reference.go or _identity.go, External Work: #11759",
     "sortOrder": 250,
     "downstreamCount": 0,
-    "trackingIssue": "[#10121](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10121)",
-    "assignee": "feynman-agent-bot",
+    "trackingIssue": "N/A",
+    "assignee": "",
     "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
@@ -2439,11 +2439,11 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go",
+    "notes": "Missing _reference.go or _identity.go, External Work: #11759",
     "sortOrder": 14,
     "downstreamCount": 11,
-    "trackingIssue": "[#11759](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11759)",
-    "assignee": "daedalus-agent-bot",
+    "trackingIssue": "N/A",
+    "assignee": "",
     "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
@@ -2468,7 +2468,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, Tracking issue #10122 is closed but direct controller is not registered in code",
+    "notes": "Missing _reference.go or _identity.go, Tracking issue #10122 is closed but direct controller is not registered in code, External Work: #9999, External Work: #9998",
     "sortOrder": 251,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -2501,8 +2501,8 @@
     "notes": "Missing _reference.go or _identity.go, External Work: #9998",
     "sortOrder": 252,
     "downstreamCount": 0,
-    "trackingIssue": "[#10123](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10123)",
-    "assignee": "feynman-agent-bot",
+    "trackingIssue": "N/A",
+    "assignee": "",
     "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
@@ -2528,7 +2528,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #4942, External Work: #9999",
+    "notes": "Missing _reference.go or _identity.go, External Work: #9999",
     "sortOrder": 253,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -2557,11 +2557,11 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go",
+    "notes": "Missing _reference.go or _identity.go, External Work: #10002, External Work: #5608",
     "sortOrder": 254,
     "downstreamCount": 0,
-    "trackingIssue": "[#10124](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10124)",
-    "assignee": "factorybot-robot, feynman-agent-bot",
+    "trackingIssue": "N/A",
+    "assignee": "",
     "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
@@ -2587,7 +2587,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #5608, External Work: #10002",
+    "notes": "Missing _reference.go or _identity.go, External Work: #10002, External Work: #5608",
     "sortOrder": 255,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -2901,7 +2901,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #6132, External Work: #10017",
+    "notes": "Missing _reference.go or _identity.go, External Work: #10017, External Work: #6132",
     "sortOrder": 264,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -3045,7 +3045,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #10746 is closed but direct controller is not registered in code, External Work: #13581",
+    "notes": "Tracking issue #10746 is closed but direct controller is not registered in code, External Work: #13581, External Work: #12361, External Work: #10029",
     "sortOrder": 269,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -3393,7 +3393,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #5953, External Work: #13410",
+    "notes": "External Work: #13410, External Work: #11543, External Work: #5953",
     "sortOrder": 9,
     "downstreamCount": 23,
     "trackingIssue": "[#11543](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11543)",
@@ -3481,7 +3481,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #10845 is closed but direct controller is not registered in code, External Work: #4602, External Work: #5399",
+    "notes": "Tracking issue #10845 is closed but direct controller is not registered in code, External Work: #5399",
     "sortOrder": 57,
     "downstreamCount": 2,
     "trackingIssue": "N/A",
@@ -3758,7 +3758,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "containeranalysis",
@@ -3869,7 +3869,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #361, External Work: #401, External Work: #437, External Work: #441, External Work: #468, External Work: #477, External Work: #576, External Work: #699, External Work: #1792, External Work: #4987, External Work: #5085, External Work: #5086, External Work: #5514, External Work: #5901, External Work: #6496, External Work: #6652, External Work: #6654, External Work: #6655, External Work: #6831, External Work: #7495, External Work: #8135, External Work: #8960, External Work: #9813, External Work: #11647, External Work: #11911, External Work: #12144, External Work: #12174, External Work: #12372, External Work: #12883, External Work: #12906, External Work: #13421, External Work: #14238, External Work: #15381, External Work: #15940, External Work: #16333",
+    "notes": "External Work: #16333, External Work: #15940, External Work: #15381, External Work: #14238, External Work: #13421, External Work: #12883, External Work: #12372, External Work: #12174, External Work: #12144, External Work: #11911, External Work: #11647, External Work: #9813, External Work: #8960, External Work: #7495, External Work: #6655, External Work: #6654, External Work: #6652, External Work: #5901, External Work: #5514, External Work: #12906, External Work: #8135, External Work: #6831, External Work: #5086, External Work: #5085, External Work: #4987",
     "sortOrder": 61,
     "downstreamCount": 2,
     "trackingIssue": "N/A",
@@ -3901,7 +3901,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #10886 is closed but direct controller is not registered in code, External Work: #479, External Work: #2775, External Work: #10410, External Work: #10534, External Work: #13420, External Work: #13421",
+    "notes": "Tracking issue #10886 is closed but direct controller is not registered in code, External Work: #13421, External Work: #13420, External Work: #10534, External Work: #10410",
     "sortOrder": 283,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -4111,7 +4111,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #844, External Work: #3287, External Work: #4982, External Work: #5355, External Work: #9777, External Work: #10415, External Work: #15420",
+    "notes": "External Work: #10415, External Work: #9777, External Work: #5355, External Work: #15420",
     "sortOrder": 293,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -4170,7 +4170,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 295,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -4263,7 +4263,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "dataflow",
@@ -4385,7 +4385,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #10695 is closed but direct controller is not registered in code, External Work: #814, External Work: #8023, External Work: #9000, External Work: #12241, External Work: #13292, External Work: #15299",
+    "notes": "Tracking issue #10695 is closed but direct controller is not registered in code, External Work: #15299, External Work: #12241, External Work: #9000, External Work: #8023, External Work: #13292, External Work: #5609",
     "sortOrder": 25,
     "downstreamCount": 6,
     "trackingIssue": "N/A",
@@ -4510,7 +4510,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "dialogflow",
@@ -4532,12 +4532,12 @@
       "tests": false
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #14981",
+    "notes": "Missing _reference.go or _identity.go, External Work: #14981",
     "sortOrder": 336,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Investigation/Setup"
+    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
     "group": "dialogflowcx",
@@ -5051,7 +5051,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #691, External Work: #2291",
+    "notes": "External Work: #10731",
     "sortOrder": 369,
     "downstreamCount": 0,
     "trackingIssue": "[#10731](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10731)",
@@ -5114,7 +5114,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "firebasedatabase",
@@ -5143,7 +5143,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "firebasehosting",
@@ -5199,7 +5199,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "firebase",
@@ -5226,7 +5226,7 @@
     "downstreamCount": 1,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "firebasestorage",
@@ -5332,7 +5332,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #405, External Work: #9481",
+    "notes": "External Work: #9481, External Work: #11677, External Work: #5474, External Work: #5434, External Work: #5008",
     "sortOrder": 1,
     "downstreamCount": 394,
     "trackingIssue": "N/A",
@@ -5388,7 +5388,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 67,
     "downstreamCount": 2,
     "trackingIssue": "N/A",
@@ -5476,7 +5476,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "healthcare",
@@ -5666,7 +5666,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #7650, External Work: #16393, External Work: #16463",
+    "notes": "Missing _reference.go or _identity.go, External Work: #16463, External Work: #16393, External Work: #14141, External Work: #14133, External Work: #7650",
     "sortOrder": 397,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -5696,7 +5696,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #384, External Work: #404, External Work: #709, External Work: #772, External Work: #793, External Work: #855, External Work: #1082, External Work: #14141, External Work: #16463",
+    "notes": "Missing _reference.go or _identity.go, External Work: #16463, External Work: #14141",
     "sortOrder": 398,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -5723,7 +5723,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #384, External Work: #760",
+    "notes": "Missing _reference.go or _identity.go, External Work: #10735, External Work: #6675",
     "sortOrder": 7,
     "downstreamCount": 53,
     "trackingIssue": "[#10735](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10735)",
@@ -5752,7 +5752,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #425, External Work: #3338, External Work: #6675",
+    "notes": "External Work: #6675",
     "sortOrder": 399,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -5837,7 +5837,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #1839, External Work: #14158",
+    "notes": "Missing _reference.go or _identity.go, External Work: #14160, External Work: #14159, External Work: #14158, External Work: #14418",
     "sortOrder": 104,
     "downstreamCount": 1,
     "trackingIssue": "N/A",
@@ -5957,7 +5957,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "identityplatform",
@@ -5986,7 +5986,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "identityplatform",
@@ -6015,7 +6015,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "identityplatform",
@@ -6042,7 +6042,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "identityplatform",
@@ -6098,7 +6098,7 @@
     "downstreamCount": 1,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "identityplatform",
@@ -6185,7 +6185,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "kms",
@@ -6237,7 +6237,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #14095 is closed but direct controller is not registered in code",
+    "notes": "Tracking issue #14095 is closed but direct controller is not registered in code, Missing _reference.go or _identity.go",
     "sortOrder": 413,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6292,7 +6292,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #14324 is closed but direct controller is not registered in code",
+    "notes": "Tracking issue #14324 is closed but direct controller is not registered in code, Missing _reference.go or _identity.go",
     "sortOrder": 416,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6319,7 +6319,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #14325 is closed but direct controller is not registered in code",
+    "notes": "Tracking issue #14325 is closed but direct controller is not registered in code, Missing _reference.go or _identity.go",
     "sortOrder": 417,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6482,7 +6482,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "memcache",
@@ -6533,7 +6533,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #589, External Work: #648, External Work: #656, External Work: #5641, External Work: #6991, External Work: #14166",
+    "notes": "External Work: #14166, External Work: #6991, External Work: #5641",
     "sortOrder": 107,
     "downstreamCount": 1,
     "trackingIssue": "N/A",
@@ -6645,7 +6645,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "",
+    "notes": "External Work: #7684",
     "sortOrder": 434,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6674,7 +6674,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "",
+    "notes": "External Work: #10147, External Work: #5559",
     "sortOrder": 109,
     "downstreamCount": 1,
     "trackingIssue": "N/A",
@@ -6704,7 +6704,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #5559, External Work: #10147",
+    "notes": "Missing _reference.go or _identity.go, External Work: #10147, External Work: #5559",
     "sortOrder": 435,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6734,7 +6734,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #2469, External Work: #5714, External Work: #9566",
+    "notes": "External Work: #9566, External Work: #5714",
     "sortOrder": 436,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6822,7 +6822,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #5077, External Work: #12373",
+    "notes": "External Work: #12373, External Work: #5077",
     "sortOrder": 445,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6967,7 +6967,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #10612 is closed but direct controller is not registered in code, External Work: #7277",
+    "notes": "Tracking issue #10612 is closed but direct controller is not registered in code, Missing _reference.go or _identity.go, External Work: #7277",
     "sortOrder": 457,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -7115,7 +7115,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #602",
+    "notes": "Missing _reference.go or _identity.go, External Work: #602",
     "sortOrder": 463,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -7204,7 +7204,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go",
+    "notes": "Missing _reference.go or _identity.go, External Work: #10939",
     "sortOrder": 470,
     "downstreamCount": 0,
     "trackingIssue": "[#10939](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10939)",
@@ -7294,7 +7294,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "privateca",
@@ -7351,7 +7351,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #11613",
+    "notes": "Missing _reference.go or _identity.go, External Work: #11613, External Work: #10363",
     "sortOrder": 477,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -7442,7 +7442,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #340, External Work: #388, External Work: #402, External Work: #505, External Work: #654, External Work: #720, External Work: #818, External Work: #1734, External Work: #2188, External Work: #5098, External Work: #5240, External Work: #5888, External Work: #6849, External Work: #12640, External Work: #12757, External Work: #12773, External Work: #12950, External Work: #12958, External Work: #12959, External Work: #12964, External Work: #13060, External Work: #14166, External Work: #14167, External Work: #14168, External Work: #14409, External Work: #14425, External Work: #14426, External Work: #14429, External Work: #14434, External Work: #15593, External Work: #15594",
+    "notes": "External Work: #12959, External Work: #12958, External Work: #12950, External Work: #12757, External Work: #12640, External Work: #11197, External Work: #11133, External Work: #11034, External Work: #10037, External Work: #5721, External Work: #5240",
     "sortOrder": 3,
     "downstreamCount": 389,
     "trackingIssue": "N/A",
@@ -7804,7 +7804,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #772, External Work: #813, External Work: #5554, External Work: #6686, External Work: #9714, External Work: #12710, External Work: #12963, External Work: #13690, External Work: #14417, External Work: #16394",
+    "notes": "External Work: #16394, External Work: #13690, External Work: #12963, External Work: #12710, External Work: #9714, External Work: #6686, External Work: #5554, External Work: #14417",
     "sortOrder": 490,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -7885,7 +7885,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #548, External Work: #7148, External Work: #8796, External Work: #11862, External Work: #11863",
+    "notes": "Missing _reference.go or _identity.go, External Work: #11862, External Work: #8796, External Work: #11863, External Work: #7148",
     "sortOrder": 494,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -7972,12 +7972,12 @@
       "tests": false
     },
     "mocksLastRefreshed": "Never",
-    "notes": "",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 499,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Investigation/Setup"
+    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
   },
   {
     "group": "securitycenter",
@@ -8149,7 +8149,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #11599",
+    "notes": "External Work: #11599, External Work: #15284",
     "sortOrder": 72,
     "downstreamCount": 2,
     "trackingIssue": "N/A",
@@ -8266,7 +8266,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #5359",
+    "notes": "Missing _reference.go or _identity.go, External Work: #5359",
     "sortOrder": 119,
     "downstreamCount": 1,
     "trackingIssue": "N/A",
@@ -8324,7 +8324,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #5553, External Work: #5556, External Work: #9779, External Work: #12745, External Work: #12929, External Work: #12944, External Work: #14139, External Work: #14236",
+    "notes": "External Work: #16036, External Work: #14236, External Work: #14139, External Work: #12944, External Work: #12929, External Work: #12745, External Work: #11525, External Work: #9779, External Work: #5556, External Work: #5553, External Work: #5572, External Work: #5546",
     "sortOrder": 8,
     "downstreamCount": 40,
     "trackingIssue": "[#11525](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11525)",
@@ -8503,7 +8503,7 @@
     "downstreamCount": 0,
     "trackingIssue": "N/A",
     "assignee": "",
-    "stage": "Stage 4 (MockGCP/E2E Fixtures)"
+    "stage": "Investigation/Setup"
   },
   {
     "group": "tpu",
@@ -8817,7 +8817,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go",
+    "notes": "Missing _reference.go or _identity.go, External Work: #8390",
     "sortOrder": 541,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
