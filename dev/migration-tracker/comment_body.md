@@ -192,7 +192,7 @@
 | NetworkSecurityServerTLSPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #12369 |
 | NetworkServicesEdgeCacheKeyset | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | NetworkServicesEdgeCacheOrigin | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
-| NetworkServicesEdgeCacheService | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Tracking issue #10612 is closed but direct controller is not registered in code, External Work: #7277 |
+| NetworkServicesEdgeCacheService | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Tracking issue #14138 is closed but direct controller is not registered in code, External Work: #7277 |
 | NetworkServicesEndpointPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | NetworkServicesGRPCRoute | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #3520 |
 | NetworkServicesHTTPRoute | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #11687 is closed but direct controller is not registered in code, External Work: #14139 |

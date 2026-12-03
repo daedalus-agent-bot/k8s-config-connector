@@ -101,6 +101,16 @@ def main():
             if re.search(pattern, title, re.IGNORECASE):
                 matched_kind = k
                 break
+        if not matched_kind:
+            for item in data:
+                k = item["kind"]
+                g = item["group"]
+                if k.lower().startswith(g.lower()) and len(k) > len(g):
+                    suffix = k[len(g):]
+                    pattern = r'\b' + re.escape(suffix) + r'\b'
+                    if re.search(pattern, title, re.IGNORECASE):
+                        matched_kind = k
+                        break
         if matched_kind:
             # If we already have an issue for this kind, prefer OPEN over CLOSED, or newer
             if matched_kind not in overseer_issues_by_kind:

@@ -6967,7 +6967,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #10612 is closed but direct controller is not registered in code, External Work: #7277",
+    "notes": "Tracking issue #14138 is closed but direct controller is not registered in code, External Work: #7277",
     "sortOrder": 457,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
