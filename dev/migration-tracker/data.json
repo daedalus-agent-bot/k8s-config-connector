@@ -139,7 +139,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #7285, External Work: #8948, External Work: #9601",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 136,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -225,7 +225,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #8951, External Work: #14847, External Work: #14848",
+    "notes": "External Work: #14847, External Work: #14848",
     "sortOrder": 138,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -252,7 +252,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #6992, External Work: #8952",
+    "notes": "Missing _reference.go or _identity.go, External Work: #6992",
     "sortOrder": 139,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -1096,7 +1096,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #723, External Work: #5011, External Work: #5944, External Work: #11596",
+    "notes": "External Work: #723, External Work: #5944",
     "sortOrder": 197,
     "downstreamCount": 0,
     "trackingIssue": "[#10101](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10101)",
@@ -1652,7 +1652,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #7330, External Work: #7578, External Work: #9958",
+    "notes": "Missing _reference.go or _identity.go, External Work: #7330, External Work: #7578",
     "sortOrder": 234,
     "downstreamCount": 0,
     "trackingIssue": "[#10103](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10103)",
@@ -1686,7 +1686,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #450, External Work: #6975, External Work: #7736, External Work: #8857, External Work: #11605",
+    "notes": "External Work: #450, External Work: #6975, External Work: #7736, External Work: #8857",
     "sortOrder": 16,
     "downstreamCount": 9,
     "trackingIssue": "N/A",
@@ -1964,7 +1964,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #4541, External Work: #7316, External Work: #9978",
+    "notes": "Missing _reference.go or _identity.go, External Work: #4541, External Work: #7316",
     "sortOrder": 241,
     "downstreamCount": 0,
     "trackingIssue": "[#10111](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10111)",
@@ -1993,7 +1993,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #9980",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 242,
     "downstreamCount": 0,
     "trackingIssue": "[#10112](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10112)",
@@ -2231,7 +2231,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #9988",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 244,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -2263,7 +2263,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #5958, External Work: #6168, External Work: #9989",
+    "notes": "Missing _reference.go or _identity.go, External Work: #5958, External Work: #6168",
     "sortOrder": 22,
     "downstreamCount": 7,
     "trackingIssue": "N/A",
@@ -2498,7 +2498,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #9998",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 252,
     "downstreamCount": 0,
     "trackingIssue": "[#10123](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10123)",
@@ -2528,7 +2528,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #4942, External Work: #9999",
+    "notes": "Missing _reference.go or _identity.go, External Work: #4942",
     "sortOrder": 253,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -2587,7 +2587,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #5608, External Work: #10002",
+    "notes": "Missing _reference.go or _identity.go, External Work: #5608",
     "sortOrder": 255,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -2617,7 +2617,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #10003",
+    "notes": "",
     "sortOrder": 256,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -2784,7 +2784,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #10012",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 261,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -2901,7 +2901,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #6132, External Work: #10017",
+    "notes": "Missing _reference.go or _identity.go, External Work: #6132",
     "sortOrder": 264,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -3167,7 +3167,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #10029",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 271,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -3306,7 +3306,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #10037",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 273,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -3364,7 +3364,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #11356",
+    "notes": "",
     "sortOrder": 35,
     "downstreamCount": 4,
     "trackingIssue": "N/A",
@@ -3393,7 +3393,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #5953, External Work: #13410",
+    "notes": "External Work: #13410",
     "sortOrder": 9,
     "downstreamCount": 23,
     "trackingIssue": "[#11543](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11543)",
@@ -3869,7 +3869,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #361, External Work: #401, External Work: #437, External Work: #441, External Work: #468, External Work: #477, External Work: #576, External Work: #699, External Work: #1792, External Work: #5514, External Work: #5901, External Work: #6496, External Work: #6652, External Work: #6654, External Work: #6655, External Work: #6831, External Work: #7495, External Work: #8135, External Work: #8960, External Work: #9813, External Work: #11647, External Work: #11911, External Work: #12144, External Work: #12174, External Work: #12372, External Work: #12883, External Work: #12906, External Work: #13421, External Work: #14238, External Work: #15381, External Work: #15940",
+    "notes": "External Work: #361, External Work: #401, External Work: #437, External Work: #441, External Work: #468, External Work: #477, External Work: #576, External Work: #699, External Work: #1792, External Work: #5514, External Work: #5901, External Work: #6496, External Work: #6652, External Work: #6654, External Work: #6655, External Work: #6831, External Work: #7495, External Work: #8135, External Work: #8960, External Work: #11647, External Work: #11911, External Work: #12144, External Work: #12174, External Work: #12372, External Work: #12883, External Work: #12906, External Work: #13421, External Work: #14238, External Work: #15381, External Work: #15940",
     "sortOrder": 61,
     "downstreamCount": 2,
     "trackingIssue": "N/A",
@@ -3901,7 +3901,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Tracking issue #10886 is closed but direct controller is not registered in code, External Work: #479, External Work: #2775, External Work: #10410, External Work: #10534, External Work: #13420, External Work: #13421",
+    "notes": "Tracking issue #10886 is closed but direct controller is not registered in code, External Work: #479, External Work: #2775, External Work: #10410, External Work: #13420, External Work: #13421",
     "sortOrder": 283,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -5332,7 +5332,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #405, External Work: #9481",
+    "notes": "External Work: #405",
     "sortOrder": 1,
     "downstreamCount": 394,
     "trackingIssue": "N/A",
@@ -5952,7 +5952,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #9416",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 404,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6562,7 +6562,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #10867",
+    "notes": "",
     "sortOrder": 108,
     "downstreamCount": 1,
     "trackingIssue": "N/A",
@@ -6704,7 +6704,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #5559, External Work: #10147",
+    "notes": "Missing _reference.go or _identity.go, External Work: #5559",
     "sortOrder": 435,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -6734,7 +6734,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #2469, External Work: #5714, External Work: #9566",
+    "notes": "External Work: #2469, External Work: #5714",
     "sortOrder": 436,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -7351,7 +7351,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "Missing _reference.go or _identity.go, External Work: #11613",
+    "notes": "Missing _reference.go or _identity.go",
     "sortOrder": 477,
     "downstreamCount": 0,
     "trackingIssue": "N/A",
@@ -8149,7 +8149,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #11599",
+    "notes": "",
     "sortOrder": 72,
     "downstreamCount": 2,
     "trackingIssue": "N/A",
@@ -8324,7 +8324,7 @@
       "tests": true
     },
     "mocksLastRefreshed": "Never",
-    "notes": "External Work: #5553, External Work: #5556, External Work: #9779, External Work: #12745, External Work: #12929, External Work: #12944, External Work: #14139, External Work: #14236",
+    "notes": "External Work: #5553, External Work: #5556, External Work: #12745, External Work: #12929, External Work: #12944, External Work: #14139, External Work: #14236",
     "sortOrder": 8,
     "downstreamCount": 40,
     "trackingIssue": "[#11525](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11525)",

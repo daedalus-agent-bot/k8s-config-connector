@@ -14,11 +14,11 @@
 | APIGatewayAPIConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | APIGatewayGateway | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | AccessContextManagerAccessLevel | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
-| AccessContextManagerAccessLevelCondition | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #7285, External Work: #8948, External Work: #9601 |
+| AccessContextManagerAccessLevelCondition | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | AccessContextManagerAccessPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #4820, External Work: #4821, External Work: #12332 |
 | AccessContextManagerGCPUserAccessBinding | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #14329 is closed but direct controller is not registered in code |
-| AccessContextManagerServicePerimeter | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #8951, External Work: #14847, External Work: #14848 |
-| AccessContextManagerServicePerimeterResource | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #6992, External Work: #8952 |
+| AccessContextManagerServicePerimeter | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #14847, External Work: #14848 |
+| AccessContextManagerServicePerimeterResource | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #6992 |
 | AlloyDBBackup | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | AlloyDBUser | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | ApigeeAddonsConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #14330 is closed but direct controller is not registered in code |
@@ -40,7 +40,7 @@
 | BigQueryRoutine | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | BigtableInstance | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #774, External Work: #786, External Work: #12946 |
 | BigtableTable | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #8799 |
-| BillingBudgetsBudget | Stage 4 (MockGCP/E2E Fixtures) | [#10101](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10101) | factorybot-robot, walle-agent-bot | External Work: #723, External Work: #5011, External Work: #5944, External Work: #11596 |
+| BillingBudgetsBudget | Stage 4 (MockGCP/E2E Fixtures) | [#10101](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10101) | factorybot-robot, walle-agent-bot | External Work: #723, External Work: #5944 |
 | BinaryAuthorizationAttestor | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | BinaryAuthorizationPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #4760 |
 | CloudBuildTrigger | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #370, External Work: #796 |
@@ -50,53 +50,53 @@
 | CloudIOTDeviceRegistry | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | CloudSchedulerJob | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #956 |
 | ComputeBackendBucket | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
-| ComputeBackendBucketSignedURLKey | Stage 4 (MockGCP/E2E Fixtures) | [#10103](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10103) | factorybot-robot, daedalus-agent-bot | Missing _reference.go or _identity.go, External Work: #7330, External Work: #7578, External Work: #9958 |
-| ComputeBackendService | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #450, External Work: #6975, External Work: #7736, External Work: #8857, External Work: #11605 |
+| ComputeBackendBucketSignedURLKey | Stage 4 (MockGCP/E2E Fixtures) | [#10103](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10103) | factorybot-robot, daedalus-agent-bot | Missing _reference.go or _identity.go, External Work: #7330, External Work: #7578 |
+| ComputeBackendService | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #450, External Work: #6975, External Work: #7736, External Work: #8857 |
 | ComputeExternalVPNGateway | Stage 4 (MockGCP/E2E Fixtures) | [#10107](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10107) | factorybot-robot, feynman-agent-bot | Missing _reference.go or _identity.go |
 | ComputeFirewall | Stage 4 (MockGCP/E2E Fixtures) | [#10108](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10108) | factorybot-robot, daedalus-agent-bot | External Work: #570 |
 | ComputeFirewallPolicy | Stage 4 (MockGCP/E2E Fixtures) | [#10109](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10109) | factorybot-robot, walle-agent-bot, daedalus-agent-bot | External Work: #16332 |
 | ComputeFirewallPolicyAssociation | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
-| ComputeGlobalNetworkEndpoint | Stage 4 (MockGCP/E2E Fixtures) | [#10111](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10111) | factorybot-robot, walle-agent-bot | Missing _reference.go or _identity.go, External Work: #4541, External Work: #7316, External Work: #9978 |
-| ComputeGlobalNetworkEndpointGroup | Stage 4 (MockGCP/E2E Fixtures) | [#10112](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10112) | factorybot-robot, feynman-agent-bot | Missing _reference.go or _identity.go, External Work: #9980 |
+| ComputeGlobalNetworkEndpoint | Stage 4 (MockGCP/E2E Fixtures) | [#10111](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10111) | factorybot-robot, walle-agent-bot | Missing _reference.go or _identity.go, External Work: #4541, External Work: #7316 |
+| ComputeGlobalNetworkEndpointGroup | Stage 4 (MockGCP/E2E Fixtures) | [#10112](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10112) | factorybot-robot, feynman-agent-bot | Missing _reference.go or _identity.go |
 | ComputeHTTPSHealthCheck | Stage 4 (MockGCP/E2E Fixtures) | [#10113](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10113) | factorybot-robot, walle-agent-bot | Missing _reference.go or _identity.go |
 | ComputeHealthCheck | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeInstanceGroupManager | Stage 4 (MockGCP/E2E Fixtures) | [#10115](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10115) | factorybot-robot, feynman-agent-bot | Missing _reference.go or _identity.go |
-| ComputeInstanceGroupNamedPort | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #9988 |
-| ComputeInstanceTemplate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #5958, External Work: #6168, External Work: #9989 |
+| ComputeInstanceGroupNamedPort | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
+| ComputeInstanceTemplate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #5958, External Work: #6168 |
 | ComputeInterconnectAttachment | Stage 4 (MockGCP/E2E Fixtures) | [#10117](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10117) | factorybot-robot, feynman-agent-bot | Missing _reference.go or _identity.go |
 | ComputeMachineImage | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeManagedSSLCertificate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeNetworkEndpoint | Stage 4 (MockGCP/E2E Fixtures) | [#10121](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10121) | feynman-agent-bot | Missing _reference.go or _identity.go |
 | ComputeNetworkEndpointGroup | Stage 4 (MockGCP/E2E Fixtures) | [#11759](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11759) | daedalus-agent-bot | Missing _reference.go or _identity.go |
 | ComputeNetworkFirewallPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #10122 is closed but direct controller is not registered in code |
-| ComputeNetworkFirewallPolicyAssociation | Stage 4 (MockGCP/E2E Fixtures) | [#10123](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10123) | feynman-agent-bot | Missing _reference.go or _identity.go, External Work: #9998 |
-| ComputeNetworkFirewallPolicyRule | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #4942, External Work: #9999 |
+| ComputeNetworkFirewallPolicyAssociation | Stage 4 (MockGCP/E2E Fixtures) | [#10123](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10123) | feynman-agent-bot | Missing _reference.go or _identity.go |
+| ComputeNetworkFirewallPolicyRule | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #4942 |
 | ComputeNetworkPeering | Stage 4 (MockGCP/E2E Fixtures) | [#10124](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/10124) | factorybot-robot, feynman-agent-bot | Missing _reference.go or _identity.go |
-| ComputeNetworkPeeringRoutesConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #5608, External Work: #10002 |
-| ComputeNodeGroup | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #10003 |
+| ComputeNetworkPeeringRoutesConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #5608 |
+| ComputeNodeGroup | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | ComputeNodeTemplate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Tracking issue #10944 is closed but direct controller is not registered in code |
 | ComputeOrganizationSecurityPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #14100 is closed but direct controller is not registered in code |
 | ComputeOrganizationSecurityPolicyAssociation | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #14252 is closed but direct controller is not registered in code |
 | ComputeOrganizationSecurityPolicyRule | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #14328 is closed but direct controller is not registered in code |
 | ComputePacketMirroring | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
-| ComputePerInstanceConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #10012 |
+| ComputePerInstanceConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeProjectMetadata | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #13812 is closed but direct controller is not registered in code |
 | ComputeRegionAutoscaler | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeRegionDiskResourcePolicyAttachment | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
-| ComputeRegionNetworkEndpointGroup | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #6132, External Work: #10017 |
+| ComputeRegionNetworkEndpointGroup | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #6132 |
 | ComputeRegionPerInstanceConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #14326 is closed but direct controller is not registered in code |
 | ComputeRegionSSLPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeResourcePolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | ComputeRoute | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Tracking issue #10746 is closed but direct controller is not registered in code, External Work: #13581 |
 | ComputeRouterInterface | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Tracking issue #10749 is closed but direct controller is not registered in code |
 | ComputeRouterNAT | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #12700 is closed but direct controller is not registered in code, External Work: #12361 |
-| ComputeRouterPeer | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #10029 |
+| ComputeRouterPeer | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeSSLCertificate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #476, External Work: #505, External Work: #803 |
 | ComputeServiceAttachment | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
-| ComputeSharedVPCHostProject | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #10037 |
+| ComputeSharedVPCHostProject | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeSharedVPCServiceProject | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #402, External Work: #687 |
-| ComputeSnapshot | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #11356 |
-| ComputeSubnetwork | Stage 4 (MockGCP/E2E Fixtures) | [#11543](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11543) | walle-agent-bot | External Work: #5953, External Work: #13410 |
+| ComputeSnapshot | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
+| ComputeSubnetwork | Stage 4 (MockGCP/E2E Fixtures) | [#11543](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11543) | walle-agent-bot | External Work: #13410 |
 | ComputeTargetGRPCProxy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeTargetHTTPProxy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ComputeTargetHTTPSProxy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Tracking issue #10845 is closed but direct controller is not registered in code, External Work: #4602, External Work: #5399 |
@@ -110,8 +110,8 @@
 | ContainerAnalysisNote | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #13349 |
 | ContainerAnalysisOccurrence | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ContainerAttachedCluster | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
-| ContainerCluster | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #361, External Work: #401, External Work: #437, External Work: #441, External Work: #468, External Work: #477, External Work: #576, External Work: #699, External Work: #1792, External Work: #5514, External Work: #5901, External Work: #6496, External Work: #6652, External Work: #6654, External Work: #6655, External Work: #6831, External Work: #7495, External Work: #8135, External Work: #8960, External Work: #9813, External Work: #11647, External Work: #11911, External Work: #12144, External Work: #12174, External Work: #12372, External Work: #12883, External Work: #12906, External Work: #13421, External Work: #14238, External Work: #15381, External Work: #15940 |
-| ContainerNodePool | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Tracking issue #10886 is closed but direct controller is not registered in code, External Work: #479, External Work: #2775, External Work: #10410, External Work: #10534, External Work: #13420, External Work: #13421 |
+| ContainerCluster | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #361, External Work: #401, External Work: #437, External Work: #441, External Work: #468, External Work: #477, External Work: #576, External Work: #699, External Work: #1792, External Work: #5514, External Work: #5901, External Work: #6496, External Work: #6652, External Work: #6654, External Work: #6655, External Work: #6831, External Work: #7495, External Work: #8135, External Work: #8960, External Work: #11647, External Work: #11911, External Work: #12144, External Work: #12174, External Work: #12372, External Work: #12883, External Work: #12906, External Work: #13421, External Work: #14238, External Work: #15381, External Work: #15940 |
+| ContainerNodePool | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Tracking issue #10886 is closed but direct controller is not registered in code, External Work: #479, External Work: #2775, External Work: #10410, External Work: #13420, External Work: #13421 |
 | DLPDeidentifyTemplate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | DLPInspectTemplate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | DLPJobTrigger | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #7417 |
@@ -149,7 +149,7 @@
 | FirebaseHostingSite | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #13811 is closed but direct controller is not registered in code |
 | FirebaseProject | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #14098 is closed but direct controller is not registered in code |
 | FirebaseWebApp | Investigation/Setup | N/A |  | External Work: #15941 |
-| Folder | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #405, External Work: #9481 |
+| Folder | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #405 |
 | GKEHubFeature | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | GKEHubMembership | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | HealthcareDataset | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
@@ -166,7 +166,7 @@
 | IAMWorkloadIdentityPoolProvider | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | IAPBrand | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | IAPIdentityAwareProxyClient | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #450 |
-| IdentityPlatformConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #9416 |
+| IdentityPlatformConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | IdentityPlatformDefaultSupportedIDPConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | IdentityPlatformInboundSAMLConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | IdentityPlatformOAuthIDPConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
@@ -178,13 +178,13 @@
 | MLEngineModel | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | MemcacheInstance | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | MonitoringAlertPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #589, External Work: #648, External Work: #656, External Work: #6991, External Work: #14166, External Work: #17165 |
-| MonitoringGroup | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #10867 |
+| MonitoringGroup | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | MonitoringMetricDescriptor | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #12554, External Work: #12767 |
 | MonitoringMonitoredProject | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #5721 |
 | MonitoringNotificationChannel | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | MonitoringService | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
-| MonitoringServiceLevelObjective | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #5559, External Work: #10147 |
-| MonitoringUptimeCheckConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #2469, External Work: #5714, External Work: #9566 |
+| MonitoringServiceLevelObjective | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #5559 |
+| MonitoringUptimeCheckConfig | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #2469, External Work: #5714 |
 | NetworkConnectivityHub | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #14168 |
 | NetworkConnectivitySpoke | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #12368 |
 | NetworkSecurityAuthorizationPolicy | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #5077, External Work: #12373 |
@@ -203,7 +203,7 @@
 | OSConfigOSPolicyAssignment | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | OSConfigPatchDeployment | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | OSLoginSSHPublicKey | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #13813 is closed but direct controller is not registered in code |
-| PrivateCACertificate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #11613 |
+| PrivateCACertificate | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | PrivateCACertificateAuthority | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #10363 |
 | Project | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #340, External Work: #388, External Work: #402, External Work: #505, External Work: #654, External Work: #720, External Work: #818, External Work: #1734, External Work: #2188, External Work: #5098, External Work: #5888, External Work: #6849, External Work: #12640, External Work: #12757, External Work: #12773, External Work: #12950, External Work: #12958, External Work: #12959, External Work: #12964, External Work: #13060, External Work: #13214, External Work: #14166, External Work: #14167, External Work: #14168, External Work: #14409, External Work: #14425, External Work: #14426, External Work: #14429, External Work: #14434, External Work: #15593, External Work: #15594, External Work: #16942, External Work: #16996 |
 | PubSubLiteReservation | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
@@ -216,12 +216,12 @@
 | SQLSSLCert | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, Tracking issue #13814 is closed but direct controller is not registered in code |
 | SQLUser | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #548, External Work: #7148, External Work: #8796, External Work: #11862, External Work: #11863 |
 | SecurityCenterSource | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
-| ServiceIdentity | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #11599 |
+| ServiceIdentity | Stage 4 (MockGCP/E2E Fixtures) | N/A |  |  |
 | ServiceNetworkingConnection | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | ServiceUsageConsumerQuotaOverride | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | SourceRepoRepository | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #6319 |
 | SpannerDatabase | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | External Work: #5359 |
-| StorageBucket | Stage 4 (MockGCP/E2E Fixtures) | [#11525](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11525) | walle-agent-bot, daedalus-agent-bot | External Work: #5553, External Work: #5556, External Work: #9779, External Work: #12745, External Work: #12929, External Work: #12944, External Work: #14139, External Work: #14236 |
+| StorageBucket | Stage 4 (MockGCP/E2E Fixtures) | [#11525](https://github.com/GoogleCloudPlatform/k8s-config-connector/issues/11525) | walle-agent-bot, daedalus-agent-bot | External Work: #5553, External Work: #5556, External Work: #12745, External Work: #12929, External Work: #12944, External Work: #14139, External Work: #14236 |
 | StorageBucketAccessControl | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go, External Work: #681 |
 | StorageDefaultObjectAccessControl | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
 | StorageHMACKey | Stage 4 (MockGCP/E2E Fixtures) | N/A |  | Missing _reference.go or _identity.go |
